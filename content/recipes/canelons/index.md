@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T12:00:00-06:00
 title: "Sant Esteve Canelons"
-description: "Catalan Sant Esteve canelons, two ways: iaia Pepeta's family version (about 40 canelons, with chicken and eggs in the filling) and chef Nandu Jubany's version (about 24, with foie gras)."
+description: "Catalan Sant Esteve canelons, two ways: iaia Pepeta's family version (with chicken and eggs in the filling) and chef Nandu Jubany's version (with foie gras), both scaled to about 40 canelons."
 image: main.webp
 categories: [mains]
 author: [iaia Pepeta, Nandu Jubany]
@@ -73,13 +73,16 @@ ingredients:
     group: filling
     onlyForVariation: [pepeta]
     item: { en: "tomatoes", ca: "tomàquets", es: "tomates" }
-  - id: onions_pepeta
+  - id: onions
     emoji: "🧅"
     amount: 2
     unit: unit
     group: filling
-    onlyForVariation: [pepeta]
     item: { en: "onions", ca: "cebes", es: "cebollas" }
+    note:
+      en: "Nandu Jubany version: chopped"
+      ca: "versió Nandu Jubany: picades"
+      es: "versión Nandu Jubany: picadas"
   - id: carrot
     emoji: "🥕"
     amount: 1
@@ -111,47 +114,39 @@ ingredients:
       es: "enteros, cuidado si está caliente"
   - id: pork
     emoji: "🐖"
-    amount: 1
+    amount: 1.7
     unit: kg
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "lean pork", ca: "carn magra de porc", es: "carne magra de cerdo" }
     note:
-      en: "Nandu Jubany version adapted from [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), makes about 24 canelons"
-      ca: "versió de Nandu Jubany adaptada d'[Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), en surten uns 24 canelons"
-      es: "versión de Nandu Jubany adaptada de [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), salen unos 24 canelones"
+      en: "Nandu Jubany version adapted from [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), quantities scaled proportionally from the original 24 canelons to 40, to match the Pepeta version"
+      ca: "versió de Nandu Jubany adaptada d'[Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), quantitats escalades proporcionalment dels 24 canelons originals a 40, per igualar la versió Pepeta"
+      es: "versión de Nandu Jubany adaptada de [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), cantidades escaladas proporcionalmente de los 24 canelones originales a 40, para igualar la versión Pepeta"
   - id: beef
     emoji: "🐄"
-    amount: 1
+    amount: 1.7
     unit: kg
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "beef", ca: "carn de vedella", es: "carne de ternera" }
   - id: foie_gras
     emoji: "🦆"
-    amount: 300
+    amount: 500
     unit: g
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "fresh duck foie gras", ca: "foie-gras d'ànec fresc", es: "foie-gras de pato fresco" }
-  - id: onion
-    emoji: "🧅"
-    amount: 1
-    unit: unit
-    group: filling
-    onlyForVariation: [nandu_jubany]
-    item: { en: "medium onion", ca: "ceba mitjana", es: "cebolla mediana" }
-    note: { en: "chopped", ca: "picada", es: "picada" }
   - id: olive_oil
     emoji: "🫒"
-    amount: 200
+    amount: 330
     unit: ml
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "olive oil", ca: "oli d'oliva", es: "aceite de oliva" }
   - id: rancid_wine
     emoji: "🍷"
-    amount: 100
+    amount: 170
     unit: ml
     group: filling
     onlyForVariation: [nandu_jubany]
@@ -162,71 +157,43 @@ ingredients:
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "salt", ca: "sal", es: "sal" }
-  - id: onion_bechamel_pepeta
-    emoji: "🧅"
-    amount: 0
-    unit: as_needed
-    group: bechamel
-    onlyForVariation: [pepeta]
-    item: { en: "onion", ca: "ceba", es: "cebolla" }
-    note:
-      en: "a little"
-      ca: "una mica"
-      es: "un poco"
-  - id: flour_pepeta
-    emoji: "🌾"
-    amount: 0
-    unit: as_needed
-    group: bechamel
-    onlyForVariation: [pepeta]
-    item: { en: "flour", ca: "farina", es: "harina" }
-    note:
-      en: "for a béchamel that is not too thick"
-      ca: "per a una beixamel que no sigui massa espessa"
-      es: "para una bechamel que no sea demasiado espesa"
-  - id: milk_pepeta
-    emoji: "🥛"
-    amount: 0
-    unit: as_needed
-    group: bechamel
-    onlyForVariation: [pepeta]
-    item: { en: "milk", ca: "llet", es: "leche" }
-    note:
-      en: "a splash in the filling, plus the béchamel, which should not be too thick"
-      ca: "un raig al farcit, més la beixamel, que no sigui massa espessa"
-      es: "un chorro en el relleno, más la bechamel, que no sea demasiado espesa"
   - id: milk
     emoji: "🥛"
-    amount: 1
+    amount: 1.7
     unit: l
     group: bechamel
-    onlyForVariation: [nandu_jubany]
     item: { en: "milk", ca: "llet", es: "leche" }
+    note:
+      en: "Pepeta: a splash in the filling, plus the béchamel, which should not be too thick; Nandu Jubany: for the béchamel"
+      ca: "Pepeta: un raig al farcit, més la beixamel, que no sigui massa espessa; Nandu Jubany: per a la beixamel"
+      es: "Pepeta: un chorro en el relleno, más la bechamel, que no sea demasiado espesa; Nandu Jubany: para la bechamel"
   - id: flour
     emoji: "🌾"
-    amount: 50
+    amount: 85
     unit: g
     group: bechamel
-    onlyForVariation: [nandu_jubany]
     item: { en: "flour", ca: "farina", es: "harina" }
+    note:
+      en: "Pepeta: béchamel not too thick; Nandu Jubany: for the roux"
+      ca: "Pepeta: beixamel no massa espessa; Nandu Jubany: per al roux"
+      es: "Pepeta: bechamel no demasiado espesa; Nandu Jubany: para el roux"
   - id: butter_bechamel
     emoji: "🧈"
-    amount: 50
+    amount: 85
     unit: g
     group: bechamel
     onlyForVariation: [nandu_jubany]
     item: { en: "butter", ca: "mantega", es: "mantequilla" }
   - id: onion_bechamel
     emoji: "🧅"
-    amount: 0.5
+    amount: 1
     unit: unit
     group: bechamel
-    onlyForVariation: [nandu_jubany]
     item: { en: "onion", ca: "ceba", es: "cebolla" }
     note:
-      en: "in one piece, to infuse the sauce, strained out at the end"
-      ca: "en una peça, per infusionar la salsa, es cola al final"
-      es: "en una pieza, para infusionar la salsa, se cuela al final"
+      en: "Pepeta: a little, in the béchamel; Nandu Jubany: in one piece, to infuse the sauce, strained out at the end"
+      ca: "Pepeta: una mica, a la beixamel; Nandu Jubany: en una peça, per infusionar la salsa, es cola al final"
+      es: "Pepeta: un poco, en la bechamel; Nandu Jubany: en una pieza, para infusionar la salsa, se cuela al final"
   - id: nutmeg
     emoji: "🌰"
     amount: 0
@@ -241,28 +208,16 @@ ingredients:
     group: bechamel
     onlyForVariation: [nandu_jubany]
     item: { en: "salt", ca: "sal", es: "sal" }
-  - id: pasta_sheets_pepeta
+  - id: pasta_sheets
     emoji: "🍝"
     amount: 40
     unit: unit
     group: assembly
-    onlyForVariation: [pepeta]
-    item: { en: "square canelons pasta sheets", ca: "pasta quadrada de caneló", es: "pasta cuadrada de canelón" }
-    note:
-      en: "about 40 canelons"
-      ca: "uns 40 canelons"
-      es: "unos 40 canelones"
-  - id: pasta_sheets
-    emoji: "🍝"
-    amount: 24
-    unit: unit
-    group: assembly
-    onlyForVariation: [nandu_jubany]
     item: { en: "canelons pasta sheets", ca: "plaques de pasta per a canelons", es: "placas de pasta para canelones" }
     note:
-      en: "about 4 per person, adjust as needed"
-      ca: "unes 4 per persona, ajusta segons calgui"
-      es: "unas 4 por persona, ajusta según haga falta"
+      en: "Pepeta: square pasta sheets; about 40 canelons either way"
+      ca: "Pepeta: pasta quadrada de caneló; uns 40 canelons en totes dues versions"
+      es: "Pepeta: pasta cuadrada de canelón; unos 40 canelones en ambas versiones"
   - id: grated_cheese
     emoji: "🧀"
     amount: 0
@@ -282,16 +237,16 @@ ingredients:
       es: "Nandu Jubany: para untar la fuente; Pepeta: un poco por encima antes de gratinar"
 ---
 
-1. Cook the [beef](i:beef_pepeta), [pork](i:pork_pepeta), [chicken breasts](i:chicken_breasts), [tomatoes](i:tomatoes), [onions](i:onions_pepeta) and [carrot](i:carrot) all together in a [pot](tool:pot). {variant: pepeta}
+1. Cook the [beef](i:beef_pepeta), [pork](i:pork_pepeta), [chicken breasts](i:chicken_breasts), [tomatoes](i:tomatoes), [onions](i:onions) and [carrot](i:carrot) all together in a [pot](tool:pot). {variant: pepeta}
 2. Cut the [pork](i:pork) and the [beef](i:beef) into medium cubes. {variant: nandu_jubany}
 3. Heat the [olive oil](i:olive_oil) in a [large pot](tool:pot) and brown the meat over high heat. {variant: nandu_jubany}
 4. Pour in the [vi ranci](i:rancid_wine) and let it reduce. {variant: nandu_jubany}
-5. Add the chopped [onion](i:onion) and cook for a few minutes. {variant: nandu_jubany}
+5. Add the chopped [onion](i:onions) and cook for a few minutes. {variant: nandu_jubany}
 6. Lower the heat and simmer gently, adding a spoonful of water now and then, until the meat is very tender. {variant: nandu_jubany}
 7. Add the cubed [foie gras](i:foie_gras) and cook for a few minutes more. {variant: nandu_jubany}
 8. Drain the meat in a [strainer](tool:strainer) set over a bowl, reserving the juices. {variant: nandu_jubany}
 9. Grind the cooked meat with a [meat grinder](tool:grinder); for the Pepeta version, use a coarse grind so it does not end up too fine.
-10. Put it back in the [pot](tool:pot) and add the [butter](i:butter_filling), a splash of [milk](i:milk_pepeta) and the whole [eggs](i:eggs), careful if it is hot. {variant: pepeta}
+10. Put it back in the [pot](tool:pot) and add the [butter](i:butter_filling), a splash of [milk](i:milk) and the whole [eggs](i:eggs), careful if it is hot. {variant: pepeta}
 11. Stir everything together until it is moist and tender, and the caneló filling is done. {variant: pepeta}
 12. Warm the [milk](i:milk) in a [saucepan](tool:saucepan). {variant: nandu_jubany}
 13. Melt the [butter](i:butter_bechamel) in another [saucepan](tool:saucepan) over low heat. {variant: nandu_jubany}
@@ -302,16 +257,15 @@ ingredients:
 18. Strain the béchamel through the [strainer](tool:strainer). {variant: nandu_jubany}
 19. Mix the ground meat with the reserved juices and a few spoonfuls of béchamel, and season with [salt](i:salt) to taste. {variant: nandu_jubany}
 20. Preheat the [oven](tool:oven) to 200 °C. {variant: nandu_jubany}
-21. Boil the square [pasta sheets](i:pasta_sheets_pepeta) following the package instructions. {variant: pepeta}
-22. Boil the [pasta sheets](i:pasta_sheets) following the package instructions. {variant: nandu_jubany}
-23. Lay the sheets out flat on a clean surface.
-24. Butter an [oven dish](tool:baking_dish) with the [butter](i:butter_assembly). {variant: nandu_jubany}
-25. Spoon filling onto each sheet and roll it closed.
-26. Arrange the canelons in the [oven dish](tool:baking_dish).
-27. Make the béchamel with a little [onion](i:onion_bechamel_pepeta), [flour](i:flour_pepeta) and [milk](i:milk_pepeta), better if it is not too thick. {variant: pepeta}
-28. Cover the canelons with the béchamel.
-29. Scatter the [grated cheese](i:grated_cheese) over the top.
-30. Dot a little [butter](i:butter_assembly) over the top. {variant: pepeta}
-31. To make ahead, cover and refrigerate for up to 2 days, or freeze before gratinating for up to 3 months.
-32. Brown them a little in the [oven](tool:oven) under the grill, top heat only. {variant: pepeta}
-33. Gratinate in the [oven](tool:oven) for [15 minutes](t:15m), until the cheese is golden. {variant: nandu_jubany}
+21. Boil the [pasta sheets](i:pasta_sheets) following the package instructions.
+22. Lay the sheets out flat on a clean surface.
+23. Butter an [oven dish](tool:baking_dish) with the [butter](i:butter_assembly). {variant: nandu_jubany}
+24. Spoon filling onto each sheet and roll it closed.
+25. Arrange the canelons in the [oven dish](tool:baking_dish).
+26. Make the béchamel with a little [onion](i:onion_bechamel), [flour](i:flour) and [milk](i:milk), better if it is not too thick. {variant: pepeta}
+27. Cover the canelons with the béchamel.
+28. Scatter the [grated cheese](i:grated_cheese) over the top.
+29. Dot a little [butter](i:butter_assembly) over the top. {variant: pepeta}
+30. To make ahead, cover and refrigerate for up to 2 days, or freeze before gratinating for up to 3 months.
+31. Brown them a little in the [oven](tool:oven) under the grill, top heat only. {variant: pepeta}
+32. Gratinate in the [oven](tool:oven) for [15 minutes](t:15m), until the cheese is golden. {variant: nandu_jubany}

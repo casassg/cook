@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T12:00:00-06:00
 title: "Sant Esteve Canelons"
-description: "Catalan Sant Esteve canelons, two ways: iaia Pepeta's family version (with chicken and eggs in the filling) and chef Nandu Jubany's version (with foie gras), both scaled to about 40 canelons."
+description: "Catalan Sant Esteve canelons, two ways: iaia Pepeta's family version (with chicken and eggs in the filling) and chef Nandu Jubany's version (with foie gras), both about 40 canelons."
 image: main.webp
 categories: [mains]
 author: [iaia Pepeta, Nandu Jubany]
@@ -73,16 +73,13 @@ ingredients:
     group: filling
     onlyForVariation: [pepeta]
     item: { en: "tomatoes", ca: "tomàquets", es: "tomates" }
-  - id: onions
+  - id: onions_pepeta
     emoji: "🧅"
     amount: 2
     unit: unit
     group: filling
+    onlyForVariation: [pepeta]
     item: { en: "onions", ca: "cebes", es: "cebollas" }
-    note:
-      en: "Nandu Jubany version: chopped"
-      ca: "versió Nandu Jubany: picades"
-      es: "versión Nandu Jubany: picadas"
   - id: carrot
     emoji: "🥕"
     amount: 1
@@ -114,39 +111,47 @@ ingredients:
       es: "enteros, cuidado si está caliente"
   - id: pork
     emoji: "🐖"
-    amount: 1.7
+    amount: 1
     unit: kg
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "lean pork", ca: "carn magra de porc", es: "carne magra de cerdo" }
     note:
-      en: "Nandu Jubany version adapted from [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), quantities scaled proportionally from the original 24 canelons to 40, to match the Pepeta version"
-      ca: "versió de Nandu Jubany adaptada d'[Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), quantitats escalades proporcionalment dels 24 canelons originals a 40, per igualar la versió Pepeta"
-      es: "versión de Nandu Jubany adaptada de [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), cantidades escaladas proporcionalmente de los 24 canelones originales a 40, para igualar la versión Pepeta"
+      en: "Nandu Jubany version adapted from [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), original quantities kept as written; Infobae called it 6 generous portions of 4, but the filling weight matches Pepeta's 40 canelons"
+      ca: "versió de Nandu Jubany adaptada d'[Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), quantitats originals tal com estan escrites; Infobae en deia 6 racions generoses de 4, però el pes del farcit quadra amb els 40 canelons de la Pepeta"
+      es: "versión de Nandu Jubany adaptada de [Infobae](https://www.infobae.com/espana/2024/12/24/la-receta-de-canelones-gratinados-del-chef-nandu-jubany-una-delicia-para-disfrutar-el-dia-despues-de-navidad/), cantidades originales tal como están escritas; Infobae lo llamaba 6 raciones generosas de 4, pero el peso del relleno cuadra con los 40 canelones de Pepeta"
   - id: beef
     emoji: "🐄"
-    amount: 1.7
+    amount: 1
     unit: kg
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "beef", ca: "carn de vedella", es: "carne de ternera" }
   - id: foie_gras
     emoji: "🦆"
-    amount: 500
+    amount: 300
     unit: g
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "fresh duck foie gras", ca: "foie-gras d'ànec fresc", es: "foie-gras de pato fresco" }
+  - id: onion
+    emoji: "🧅"
+    amount: 1
+    unit: unit
+    group: filling
+    onlyForVariation: [nandu_jubany]
+    item: { en: "medium onion", ca: "ceba mitjana", es: "cebolla mediana" }
+    note: { en: "chopped", ca: "picada", es: "picada" }
   - id: olive_oil
     emoji: "🫒"
-    amount: 330
+    amount: 200
     unit: ml
     group: filling
     onlyForVariation: [nandu_jubany]
     item: { en: "olive oil", ca: "oli d'oliva", es: "aceite de oliva" }
   - id: rancid_wine
     emoji: "🍷"
-    amount: 170
+    amount: 100
     unit: ml
     group: filling
     onlyForVariation: [nandu_jubany]
@@ -159,7 +164,7 @@ ingredients:
     item: { en: "salt", ca: "sal", es: "sal" }
   - id: milk
     emoji: "🥛"
-    amount: 1.7
+    amount: 1
     unit: l
     group: bechamel
     item: { en: "milk", ca: "llet", es: "leche" }
@@ -169,7 +174,7 @@ ingredients:
       es: "Pepeta: un chorro en el relleno, más la bechamel, que no sea demasiado espesa; Nandu Jubany: para la bechamel"
   - id: flour
     emoji: "🌾"
-    amount: 85
+    amount: 50
     unit: g
     group: bechamel
     item: { en: "flour", ca: "farina", es: "harina" }
@@ -179,14 +184,14 @@ ingredients:
       es: "Pepeta: bechamel no demasiado espesa; Nandu Jubany: para el roux"
   - id: butter_bechamel
     emoji: "🧈"
-    amount: 85
+    amount: 50
     unit: g
     group: bechamel
     onlyForVariation: [nandu_jubany]
     item: { en: "butter", ca: "mantega", es: "mantequilla" }
   - id: onion_bechamel
     emoji: "🧅"
-    amount: 1
+    amount: 0.5
     unit: unit
     group: bechamel
     item: { en: "onion", ca: "ceba", es: "cebolla" }
@@ -237,11 +242,11 @@ ingredients:
       es: "Nandu Jubany: para untar la fuente; Pepeta: un poco por encima antes de gratinar"
 ---
 
-1. Cook the [beef](i:beef_pepeta), [pork](i:pork_pepeta), [chicken breasts](i:chicken_breasts), [tomatoes](i:tomatoes), [onions](i:onions) and [carrot](i:carrot) all together in a [pot](tool:pot). {variant: pepeta}
+1. Cook the [beef](i:beef_pepeta), [pork](i:pork_pepeta), [chicken breasts](i:chicken_breasts), [tomatoes](i:tomatoes), [onions](i:onions_pepeta) and [carrot](i:carrot) all together in a [pot](tool:pot). {variant: pepeta}
 2. Cut the [pork](i:pork) and the [beef](i:beef) into medium cubes. {variant: nandu_jubany}
 3. Heat the [olive oil](i:olive_oil) in a [large pot](tool:pot) and brown the meat over high heat. {variant: nandu_jubany}
 4. Pour in the [vi ranci](i:rancid_wine) and let it reduce. {variant: nandu_jubany}
-5. Add the chopped [onion](i:onions) and cook for a few minutes. {variant: nandu_jubany}
+5. Add the chopped [onion](i:onion) and cook for a few minutes. {variant: nandu_jubany}
 6. Lower the heat and simmer gently, adding a spoonful of water now and then, until the meat is very tender. {variant: nandu_jubany}
 7. Add the cubed [foie gras](i:foie_gras) and cook for a few minutes more. {variant: nandu_jubany}
 8. Drain the meat in a [strainer](tool:strainer) set over a bowl, reserving the juices. {variant: nandu_jubany}

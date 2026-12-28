@@ -1,14 +1,14 @@
 ---
 title: "Canelones de San Esteban"
-description: "Canelones de San Esteban de dos maneras: la versión familiar de la iaia Pepeta (con pollo y huevos en el relleno) y la del chef Nandu Jubany (con foie-gras), ambas escaladas a unos 40 canelones."
+description: "Canelones de San Esteban de dos maneras: la versión familiar de la iaia Pepeta (con pollo y huevos en el relleno) y la del chef Nandu Jubany (con foie-gras), ambas de unos 40 canelones."
 # Structure and name translations live in index.md. Only prose lives here.
 ---
 
-1. Cuece la [carne de ternera](i:beef_pepeta), la [carne de cerdo](i:pork_pepeta), las [pechugas de pollo](i:chicken_breasts), los [tomates](i:tomatoes), las [cebollas](i:onions) y la [zanahoria](i:carrot) todo junto en una [cazuela](tool:pot). {variant: pepeta}
+1. Cuece la [carne de ternera](i:beef_pepeta), la [carne de cerdo](i:pork_pepeta), las [pechugas de pollo](i:chicken_breasts), los [tomates](i:tomatoes), las [cebollas](i:onions_pepeta) y la [zanahoria](i:carrot) todo junto en una [cazuela](tool:pot). {variant: pepeta}
 2. Corta el [cerdo](i:pork) y la [ternera](i:beef) en dados medianos. {variant: nandu_jubany}
 3. Calienta el [aceite de oliva](i:olive_oil) en una [cazuela grande](tool:pot) y dora la carne a fuego fuerte. {variant: nandu_jubany}
 4. Añade el [vino rancio](i:rancid_wine) y déjalo reducir. {variant: nandu_jubany}
-5. Añade la [cebolla](i:onions) picada y sofríe unos minutos. {variant: nandu_jubany}
+5. Añade la [cebolla](i:onion) picada y sofríe unos minutos. {variant: nandu_jubany}
 6. Baja el fuego y cocina a fuego lento, añadiendo una cucharada de agua de vez en cuando, hasta que la carne esté bien melosa. {variant: nandu_jubany}
 7. Añade el [foie-gras](i:foie_gras) cortado en dados y cocina unos minutos más. {variant: nandu_jubany}
 8. Escurre la carne en un [colador](tool:strainer) sobre un bol, reservando el jugo. {variant: nandu_jubany}

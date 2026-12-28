@@ -1,14 +1,14 @@
 ---
 title: "Canelons de Sant Esteve"
-description: "Canelons de Sant Esteve de dues maneres: la versió familiar de la iaia Pepeta (amb pollastre i ous al farcit) i la del xef Nandu Jubany (amb foie-gras), totes dues escalades a uns 40 canelons."
+description: "Canelons de Sant Esteve de dues maneres: la versió familiar de la iaia Pepeta (amb pollastre i ous al farcit) i la del xef Nandu Jubany (amb foie-gras), totes dues d'uns 40 canelons."
 # Structure and name translations live in index.md. Only prose lives here.
 ---
 
-1. Cou la [carn de vedella](i:beef_pepeta), la [carn de porc](i:pork_pepeta), les [petxugues de pollastre](i:chicken_breasts), els [tomàquets](i:tomatoes), les [cebes](i:onions) i la [pastanaga](i:carrot) tot junt en una [cassola](tool:pot). {variant: pepeta}
+1. Cou la [carn de vedella](i:beef_pepeta), la [carn de porc](i:pork_pepeta), les [petxugues de pollastre](i:chicken_breasts), els [tomàquets](i:tomatoes), les [cebes](i:onions_pepeta) i la [pastanaga](i:carrot) tot junt en una [cassola](tool:pot). {variant: pepeta}
 2. Talla el [porc](i:pork) i la [vedella](i:beef) a daus mitjans. {variant: nandu_jubany}
 3. Escalfa l'[oli d'oliva](i:olive_oil) en una [cassola gran](tool:pot) i daura la carn a foc fort. {variant: nandu_jubany}
 4. Afegeix-hi el [vi ranci](i:rancid_wine) i deixa'l reduir. {variant: nandu_jubany}
-5. Afegeix-hi la [ceba](i:onions) picada i cou-ho uns minuts. {variant: nandu_jubany}
+5. Afegeix-hi la [ceba](i:onion) picada i cou-ho uns minuts. {variant: nandu_jubany}
 6. Baixa el foc i cou-ho a foc lent, afegint-hi una cullerada d'aigua de tant en tant, fins que la carn quedi ben melosa. {variant: nandu_jubany}
 7. Afegeix-hi el [foie-gras](i:foie_gras) tallat a daus i cou-ho uns minuts més. {variant: nandu_jubany}
 8. Escorre la carn en un [colador](tool:strainer) sobre un bol, reservant-ne el suc. {variant: nandu_jubany}

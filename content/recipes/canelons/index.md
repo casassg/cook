@@ -98,14 +98,6 @@ ingredients:
       en: "to enrich the ground filling"
       ca: "per amorosir el farcit triturat"
       es: "para dar jugosidad al relleno triturado"
-  - id: milk_filling
-    emoji: "🥛"
-    amount: 0
-    unit: as_needed
-    group: filling
-    onlyForVariation: [pepeta]
-    item: { en: "milk", ca: "llet", es: "leche" }
-    note: { en: "a splash", ca: "un raig", es: "un chorro" }
   - id: eggs
     emoji: "🥚"
     amount: 4
@@ -192,7 +184,7 @@ ingredients:
       en: "for a béchamel that is not too thick"
       ca: "per a una beixamel que no sigui massa espessa"
       es: "para una bechamel que no sea demasiado espesa"
-  - id: milk_bechamel_pepeta
+  - id: milk_pepeta
     emoji: "🥛"
     amount: 0
     unit: as_needed
@@ -200,9 +192,9 @@ ingredients:
     onlyForVariation: [pepeta]
     item: { en: "milk", ca: "llet", es: "leche" }
     note:
-      en: "for a béchamel that is not too thick"
-      ca: "per a una beixamel que no sigui massa espessa"
-      es: "para una bechamel que no sea demasiado espesa"
+      en: "a splash in the filling, plus the béchamel, which should not be too thick"
+      ca: "un raig al farcit, més la beixamel, que no sigui massa espessa"
+      es: "un chorro en el relleno, más la bechamel, que no sea demasiado espesa"
   - id: milk
     emoji: "🥛"
     amount: 1
@@ -271,14 +263,6 @@ ingredients:
       en: "about 4 per person, adjust as needed"
       ca: "unes 4 per persona, ajusta segons calgui"
       es: "unas 4 por persona, ajusta según haga falta"
-  - id: butter_dish
-    emoji: "🧈"
-    amount: 0
-    unit: as_needed
-    group: assembly
-    onlyForVariation: [nandu_jubany]
-    item: { en: "butter", ca: "mantega", es: "mantequilla" }
-    note: { en: "for greasing the dish", ca: "per untar la font", es: "para untar la fuente" }
   - id: grated_cheese
     emoji: "🧀"
     amount: 0
@@ -286,50 +270,48 @@ ingredients:
     group: assembly
     item: { en: "grated cheese", ca: "formatge ratllat", es: "queso rallado" }
     note: { en: "for gratinating", ca: "per gratinar", es: "para gratinar" }
-  - id: butter_top_pepeta
+  - id: butter_assembly
     emoji: "🧈"
     amount: 0
     unit: as_needed
     group: assembly
-    onlyForVariation: [pepeta]
     item: { en: "butter", ca: "mantega", es: "mantequilla" }
     note:
-      en: "a little, on top before grilling"
-      ca: "una mica, per sobre abans d'enrossir"
-      es: "un poco, por encima antes de gratinar"
+      en: "Nandu Jubany: for greasing the dish; Pepeta: a little on top before grilling"
+      ca: "Nandu Jubany: per untar la font; Pepeta: una mica per sobre abans d'enrossir"
+      es: "Nandu Jubany: para untar la fuente; Pepeta: un poco por encima antes de gratinar"
 ---
 
 1. Cook the [beef](i:beef_pepeta), [pork](i:pork_pepeta), [chicken breasts](i:chicken_breasts), [tomatoes](i:tomatoes), [onions](i:onions_pepeta) and [carrot](i:carrot) all together in a [pot](tool:pot). {variant: pepeta}
-2. Once cooked, grind it with a [meat grinder](tool:grinder), using a coarse grind so it does not end up too fine. {variant: pepeta}
-3. Put it back in the [pot](tool:pot) and add the [butter](i:butter_filling), a splash of [milk](i:milk_filling) and the whole [eggs](i:eggs), careful if it is hot. {variant: pepeta}
-4. Stir everything together until it is moist and tender, and the caneló filling is done. {variant: pepeta}
-5. Cut the [pork](i:pork) and the [beef](i:beef) into medium cubes. {variant: nandu_jubany}
-6. Heat the [olive oil](i:olive_oil) in a [large pot](tool:pot) and brown the meat over high heat. {variant: nandu_jubany}
-7. Pour in the [vi ranci](i:rancid_wine) and let it reduce. {variant: nandu_jubany}
-8. Add the chopped [onion](i:onion) and cook for a few minutes. {variant: nandu_jubany}
-9. Lower the heat and simmer gently, adding a spoonful of water now and then, until the meat is very tender. {variant: nandu_jubany}
-10. Add the cubed [foie gras](i:foie_gras) and cook for a few minutes more. {variant: nandu_jubany}
-11. Drain the meat in a [strainer](tool:strainer) set over a bowl, reserving the juices. {variant: nandu_jubany}
-12. Grind the meat with a [meat grinder](tool:grinder). {variant: nandu_jubany}
-13. Warm the [milk](i:milk) in a [saucepan](tool:saucepan). {variant: nandu_jubany}
-14. Melt the [butter](i:butter_bechamel) in another [saucepan](tool:saucepan) over low heat. {variant: nandu_jubany}
-15. Stir in the [flour](i:flour) and cook the roux for 10 minutes, stirring, until smooth and lump-free. {variant: nandu_jubany}
-16. Whisk in the hot [milk](i:milk) a little at a time with a [whisk](tool:whisk), until the sauce is smooth. {variant: nandu_jubany}
-17. Add the [onion](i:onion_bechamel), the [nutmeg](i:nutmeg) and the [salt](i:bechamel_salt). {variant: nandu_jubany}
-18. Simmer the béchamel over low heat for [15 minutes](t:15m). {variant: nandu_jubany}
-19. Strain the béchamel through the [strainer](tool:strainer). {variant: nandu_jubany}
-20. Mix the ground meat with the reserved juices and a few spoonfuls of béchamel, and season with [salt](i:salt) to taste. {variant: nandu_jubany}
-21. Preheat the [oven](tool:oven) to 200 °C. {variant: nandu_jubany}
-22. Boil the square [pasta sheets](i:pasta_sheets_pepeta) and fill and close the canelons one by one. {variant: pepeta}
-23. Boil the [pasta sheets](i:pasta_sheets) following the package instructions. {variant: nandu_jubany}
-24. Lay the sheets out flat on a clean surface. {variant: nandu_jubany}
-25. Butter an [oven dish](tool:baking_dish) with the [butter](i:butter_dish). {variant: nandu_jubany}
-26. Spoon filling onto each sheet and roll it up. {variant: nandu_jubany}
-27. Arrange the canelons in the [oven dish](tool:baking_dish).
-28. Make the béchamel with a little [onion](i:onion_bechamel_pepeta), [flour](i:flour_pepeta) and [milk](i:milk_bechamel_pepeta), better if it is not too thick. {variant: pepeta}
-29. Cover the canelons with the béchamel.
-30. Scatter the [grated cheese](i:grated_cheese) over the top.
-31. Dot a little [butter](i:butter_top_pepeta) over the top. {variant: pepeta}
-32. To make ahead, cover and refrigerate for up to 2 days, or freeze before gratinating for up to 3 months.
-33. Brown them a little in the [oven](tool:oven) under the grill, top heat only. {variant: pepeta}
-34. Gratinate in the [oven](tool:oven) for [15 minutes](t:15m), until the cheese is golden. {variant: nandu_jubany}
+2. Cut the [pork](i:pork) and the [beef](i:beef) into medium cubes. {variant: nandu_jubany}
+3. Heat the [olive oil](i:olive_oil) in a [large pot](tool:pot) and brown the meat over high heat. {variant: nandu_jubany}
+4. Pour in the [vi ranci](i:rancid_wine) and let it reduce. {variant: nandu_jubany}
+5. Add the chopped [onion](i:onion) and cook for a few minutes. {variant: nandu_jubany}
+6. Lower the heat and simmer gently, adding a spoonful of water now and then, until the meat is very tender. {variant: nandu_jubany}
+7. Add the cubed [foie gras](i:foie_gras) and cook for a few minutes more. {variant: nandu_jubany}
+8. Drain the meat in a [strainer](tool:strainer) set over a bowl, reserving the juices. {variant: nandu_jubany}
+9. Grind the cooked meat with a [meat grinder](tool:grinder); for the Pepeta version, use a coarse grind so it does not end up too fine.
+10. Put it back in the [pot](tool:pot) and add the [butter](i:butter_filling), a splash of [milk](i:milk_pepeta) and the whole [eggs](i:eggs), careful if it is hot. {variant: pepeta}
+11. Stir everything together until it is moist and tender, and the caneló filling is done. {variant: pepeta}
+12. Warm the [milk](i:milk) in a [saucepan](tool:saucepan). {variant: nandu_jubany}
+13. Melt the [butter](i:butter_bechamel) in another [saucepan](tool:saucepan) over low heat. {variant: nandu_jubany}
+14. Stir in the [flour](i:flour) and cook the roux for 10 minutes, stirring, until smooth and lump-free. {variant: nandu_jubany}
+15. Whisk in the hot [milk](i:milk) a little at a time with a [whisk](tool:whisk), until the sauce is smooth. {variant: nandu_jubany}
+16. Add the [onion](i:onion_bechamel), the [nutmeg](i:nutmeg) and the [salt](i:bechamel_salt). {variant: nandu_jubany}
+17. Simmer the béchamel over low heat for [15 minutes](t:15m). {variant: nandu_jubany}
+18. Strain the béchamel through the [strainer](tool:strainer). {variant: nandu_jubany}
+19. Mix the ground meat with the reserved juices and a few spoonfuls of béchamel, and season with [salt](i:salt) to taste. {variant: nandu_jubany}
+20. Preheat the [oven](tool:oven) to 200 °C. {variant: nandu_jubany}
+21. Boil the square [pasta sheets](i:pasta_sheets_pepeta) following the package instructions. {variant: pepeta}
+22. Boil the [pasta sheets](i:pasta_sheets) following the package instructions. {variant: nandu_jubany}
+23. Lay the sheets out flat on a clean surface.
+24. Butter an [oven dish](tool:baking_dish) with the [butter](i:butter_assembly). {variant: nandu_jubany}
+25. Spoon filling onto each sheet and roll it closed.
+26. Arrange the canelons in the [oven dish](tool:baking_dish).
+27. Make the béchamel with a little [onion](i:onion_bechamel_pepeta), [flour](i:flour_pepeta) and [milk](i:milk_pepeta), better if it is not too thick. {variant: pepeta}
+28. Cover the canelons with the béchamel.
+29. Scatter the [grated cheese](i:grated_cheese) over the top.
+30. Dot a little [butter](i:butter_assembly) over the top. {variant: pepeta}
+31. To make ahead, cover and refrigerate for up to 2 days, or freeze before gratinating for up to 3 months.
+32. Brown them a little in the [oven](tool:oven) under the grill, top heat only. {variant: pepeta}
+33. Gratinate in the [oven](tool:oven) for [15 minutes](t:15m), until the cheese is golden. {variant: nandu_jubany}

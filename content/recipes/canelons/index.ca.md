@@ -1,5 +1,5 @@
 ---
-title: "Canelons de Sant Esteve"
+title: "Canelons"
 description: "Canelons de Sant Esteve de dues maneres: la versió familiar de la iaia Pepeta (amb pollastre i ous al farcit) i la del xef Nandu Jubany (amb foie-gras), totes dues d'uns 40 canelons."
 # Structure and name translations live in index.md. Only prose lives here.
 ---

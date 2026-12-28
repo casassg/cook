@@ -1,5 +1,5 @@
 ---
-title: "Canelones de San Esteban"
+title: "Canelones"
 description: "Canelones de San Esteban de dos maneras: la versión familiar de la iaia Pepeta (con pollo y huevos en el relleno) y la del chef Nandu Jubany (con foie-gras), ambas de unos 40 canelones."
 # Structure and name translations live in index.md. Only prose lives here.
 ---

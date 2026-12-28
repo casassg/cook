@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28T12:00:00-06:00
-title: "Sant Esteve Canelons"
+title: "Canelons"
 description: "Catalan Sant Esteve canelons, two ways: iaia Pepeta's family version (with chicken and eggs in the filling) and chef Nandu Jubany's version (with foie gras), both about 40 canelons."
 image: main.webp
 categories: [mains]
